@@ -15,6 +15,27 @@ This repository organizes the supplied SAA-C03 study question collection into fo
 | Set 3 | [101–150](Questions/Questions-101-150.md) |
 | Set 4 | [151–209](Questions/Questions-151-209.md) |
 
+## 📝 Practice Test Performance Tracking
+
+The [exam-reviews/](exam-reviews/) folder provides a structured review for each practice set. Record your actual scores, review missed questions, and track improvement over time.
+
+> **Note:** Tests are based on this repository’s four SAA-C03 question sets. Results are not recorded yet. PDF-marked answers should be independently checked before calculating a score.
+
+### 📊 Test Results Summary
+
+| Test | Date | Score | Status | Review |
+| --- | --- | --- | --- | --- |
+| Practice Test 1 | — | —/50 | ⏳ Not recorded | [View](exam-reviews/practice-test-1.md) |
+| Practice Test 2 | — | —/50 | ⏳ Not recorded | [View](exam-reviews/practice-test-2.md) |
+| Practice Test 3 | — | —/50 | ⏳ Not recorded | [View](exam-reviews/practice-test-3.md) |
+| Practice Test 4 | — | —/59 | ⏳ Not recorded | [View](exam-reviews/practice-test-4.md) |
+
+**Average Score:** Not recorded · **Target:** 85%+ (personal study goal) · **Performance Trend:** Awaiting results
+
+**Study status:** ✅ Target met (85% or higher) · ⚠️ Near target (75–84.99%) · 🔁 Needs review (below 75%) · ⏳ Not recorded
+
+These are personal practice benchmarks, not official AWS passing-score equivalents. Score each fully correct question as one point, including multi-select questions.
+
 ## PDF
 
 [Original study question PDF](PDF/SAA-C03.pdf)
