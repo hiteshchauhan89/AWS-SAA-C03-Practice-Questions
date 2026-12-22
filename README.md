@@ -26,7 +26,7 @@ This repository organizes the supplied SAA-C03 study question collection into fo
 - Verify technical details against current AWS documentation.
 - Use this material for study, not as a guarantee of questions on any certification exam.
 
-This is an independent study resource, not an official AWS certification product. The source PDF was supplied by the repository owner; the Markdown is a transcription. No independently validated answer key is included.
+This is an independent study resource, not an official AWS certification product. The source PDF was supplied by the repository owner; the Markdown is a transcription. Answer options marked in bold in the source PDF are highlighted with ✅ and a **PDF-marked answer** label, including multiple selections. These markings are transcribed, not independently verified, and may contain errors.
 
 ## Official resources
 

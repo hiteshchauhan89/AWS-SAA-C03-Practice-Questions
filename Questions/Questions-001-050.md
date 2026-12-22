@@ -2,7 +2,7 @@
 
 [Back to index](../README.md)
 
-> Transcribed from the supplied PDF. Refer to the PDF for original formatting.
+> ✅ **PDF-marked answer:** Bold options in the source PDF are highlighted below. These markings have not been independently verified; consult AWS documentation before relying on them.
 
 ## Question 1
 
@@ -12,13 +12,15 @@ The company wants to aggregate the data from all these global sites as quickly a
 
 Which solution meets these requirements?
 
-- **A.** Turn on S3 Transfer Acceleration on the destination S3 bucket. Use multipart uploads to directly upload site data to the destination S3 bucket.
+- ✅ **A. Turn on S3 Transfer Acceleration on the destination S3 bucket. Use multipart uploads to directly upload site data to the destination S3 bucket.**
 
 - **B.** Upload the data from each site to an S3 bucket in the closest Region. Use S3 Cross-Region Replication to copy objects to the destination S3 bucket. Then remove the data from the origin S3 bucket.
 
 - **C.** Schedule AWS Snowball Edge Storage Optimized device jobs daily to transfer data from each site to the closest Region. Use S3 Cross-Region Replication to copy objects to the destination S3 bucket.
 
 - **D.** Upload the data from each site to an Amazon EC2 instance in the closest Region. Store the data in an Amazon Elastic Block Store (Amazon EBS) volume. At regular intervals, take an EBS snapshot and copy it to the Region that contains the destination S3 bucket. Restore the EBS volume in that Region.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -32,9 +34,11 @@ What should the solutions architect do to meet these requirements with the LEAST
 
 - **B.** Use Amazon CloudWatch Logs to store the logs. Run SQL queries as needed from the Amazon CloudWatch console.
 
-- **C.** Use Amazon Athena directly with Amazon S3 to run the queries as needed.
+- ✅ **C. Use Amazon Athena directly with Amazon S3 to run the queries as needed.**
 
 - **D.** Use AWS Glue to catalog the logs. Use a transient Apache Spark cluster on Amazon EMR to run the SQL queries as needed.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -44,13 +48,15 @@ A company uses AWS Organizations to manage multiple AWS accounts for different d
 
 Which solution meets these requirements with the LEAST amount of operational overhead?
 
-- **A.** Add the aws:PrincipalOrgID global condition key with a reference to the organization ID to the S3 bucket policy.
+- ✅ **A. Add the aws:PrincipalOrgID global condition key with a reference to the organization ID to the S3 bucket policy.**
 
 - **B.** Create an organizational unit (OU) for each department. Add the aws:PrincipalOrgPaths global condition key to the S3 bucket policy.
 
 - **C.** Use AWS CloudTrail to monitor the CreateAccount, InviteAccountToOrganization, LeaveOrganization, and RemoveAccountFromOrganization events. Update the S3 bucket policy accordingly.
 
 - **D.** Tag each user that needs access to the S3 bucket. Add the aws:PrincipalTag global condition key to the S3 bucket policy.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -60,13 +66,15 @@ An application runs on an Amazon EC2 instance in a VPC. The application processe
 
 Which solution will provide private network connectivity to Amazon S3?
 
-- **A.** Create a gateway VPC endpoint to the S3 bucket.
+- ✅ **A. Create a gateway VPC endpoint to the S3 bucket.**
 
 - **B.** Stream the logs to Amazon CloudWatch Logs. Export the logs to the S3 bucket.
 
 - **C.** Create an instance profile on Amazon EC2 to allow S3 access.
 
 - **D.** Create an Amazon API Gateway API with a private link to access the S3 endpoint.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -80,9 +88,11 @@ What should a solutions architect propose to ensure users see all of their docum
 
 - **B.** Configure the Application Load Balancer to direct a user to the server with the documents
 
-- **C.** Copy the data from both EBS volumes to Amazon EFS. Modify the application to save new documents to Amazon EFS
+- ✅ **C. Copy the data from both EBS volumes to Amazon EFS. Modify the application to save new documents to Amazon EFS**
 
 - **D.** Configure the Application Load Balancer to send the request to both servers. Return each document from the correct server
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -96,9 +106,11 @@ Which solution will meet these requirements?
 
 - **B.** Create an AWS Snowball Edge job. Receive a Snowball Edge device on premises. Use the Snowball Edge client to transfer data to the device. Return the device so that AWS can import the data into Amazon S3.
 
-- **C.** Deploy an S3 File Gateway on premises. Create a public service endpoint to connect to the S3 File Gateway. Create an S3 bucket. Create a new NFS file share on the S3 File Gateway. Point the new file share to the S3 bucket. Transfer the data from the existing NFS file share to the S3 File Gateway.
+- ✅ **C. Deploy an S3 File Gateway on premises. Create a public service endpoint to connect to the S3 File Gateway. Create an S3 bucket. Create a new NFS file share on the S3 File Gateway. Point the new file share to the S3 bucket. Transfer the data from the existing NFS file share to the S3 File Gateway.**
 
 - **D.** Set up an AWS Direct Connect connection between the on-premises network and AWS. Deploy an S3 File Gateway on premises. Create a public virtual interface (VIF) to connect to the S3 File Gateway. Create an S3 bucket. Create a new NFS file share on the S3 File Gateway. Point the new file share to the S3 bucket. Transfer the data from the existing NFS file share to the S3 File Gateway.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -108,7 +120,7 @@ A company has an application that ingests incoming messages. Dozens of other app
 
 Which solution meets these requirements?
 
-- **A.** Persist the messages to Amazon Kinesis Data Analytics. Configure the consumer applications to read and process the messages.
+- ✅ **A. Persist the messages to Amazon Kinesis Data Analytics. Configure the consumer applications to read and process the messages.**
 
 - **B.** Deploy the ingestion application on Amazon EC2 instances in an Auto Scaling group to scale the number of EC2 instances based on CPU metrics.
 
@@ -116,6 +128,8 @@ Which solution meets these requirements?
 
 
 - **D.** Publish the messages to an Amazon Simple Notification Service (Amazon SNS) topic with multiple Amazon Simple Queue Service (Amazon SOS) subscriptions. Configure the consumer applications to process the messages from the queues.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -129,9 +143,11 @@ How should a solutions architect design the architecture to meet these requireme
 
 - **B.** Configure an Amazon Simple Queue Service (Amazon SQS) queue as a destination for the jobs. Implement the compute nodes with Amazon EC2 instances that are managed in an Auto Scaling group. Configure EC2 Auto Scaling based on the size of the queue.
 
-- **C.** Implement the primary server and the compute nodes with Amazon EC2 instances that are managed in an Auto Scaling group. Configure AWS CloudTrail as a destination for the jobs. Configure EC2 Auto Scaling based on the load on the primary server.
+- ✅ **C. Implement the primary server and the compute nodes with Amazon EC2 instances that are managed in an Auto Scaling group. Configure AWS CloudTrail as a destination for the jobs. Configure EC2 Auto Scaling based on the load on the primary server.**
 
 - **D.** Implement the primary server and the compute nodes with Amazon EC2 instances that are managed in an Auto Scaling group. Configure Amazon EventBridge (Amazon CloudWatch Events) as a destination for the jobs. Configure EC2 Auto Scaling based on the load on the compute nodes.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -149,7 +165,9 @@ Which solution will meet these requirements?
 
 - **C.** Create an Amazon FSx for Windows File Server file system to extend the company's storage space.
 
-- **D.** Install a utility on each user's computer to access Amazon S3. Create an S3 Lifecycle policy to transition the data to S3 Glacier Flexible Retrieval after 7 days.
+- ✅ **D. Install a utility on each user's computer to access Amazon S3. Create an S3 Lifecycle policy to transition the data to S3 Glacier Flexible Retrieval after 7 days.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -159,13 +177,15 @@ A company is building an ecommerce web application on AWS. The application sends
 
 Which solution will meet these requirements?
 
-- **A.** Use an API Gateway integration to publish a message to an Amazon Simple Notification Service (Amazon SNS) topic when the application receives an order. Subscribe an AWS Lambda function to the topic to perform processing.
+- ✅ **A. Use an API Gateway integration to publish a message to an Amazon Simple Notification Service (Amazon SNS) topic when the application receives an order. Subscribe an AWS Lambda function to the topic to perform processing.**
 
 - **B.** Use an API Gateway integration to send a message to an Amazon Simple Queue Service (Amazon SQS) FIFO queue when the application receives an order. Configure the SQS FIFO queue to invoke an AWS Lambda function for processing.
 
 - **C.** Use an API Gateway authorizer to block any requests while the application processes an order.
 
 - **D.** Use an API Gateway integration to send a message to an Amazon Simple Queue Service (Amazon SQS) standard queue when the application receives an order. Configure the SQS standard queue to invoke an AWS Lambda function for processing.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -179,11 +199,13 @@ What should a solutions architect do to accomplish this goal?
 
 - **A.** Use AWS Secrets Manager. Turn on automatic rotation.
 
-- **B.** Use AWS Systems Manager Parameter Store. Turn on automatic rotation.
+- ✅ **B. Use AWS Systems Manager Parameter Store. Turn on automatic rotation.**
 
 - **C.** Create an Amazon S3 bucket to store objects that are encrypted with an AWS Key Management Service (AWS KMS) encryption key. Migrate the credential file to the S3 bucket. Point the application to the S3 bucket.
 
 - **D.** Create an encrypted Amazon Elastic Block Store (Amazon EBS) volume for each EC2 instance. Attach the new EBS volume to each EC2 instance. Migrate the credential file to the new EBS volume. Point the application to the new EBS volume.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -197,9 +219,11 @@ What should a solutions architect do to meet these requirements?
 
 - **B.** Create an Amazon CloudFront distribution that has the ALB as an origin. Create an AWS Global Accelerator standard accelerator that has the S3 bucket as an endpoint Configure Route 53 to route traffic to the CloudFront distribution.
 
-- **C.** Create an Amazon CloudFront distribution that has the S3 bucket as an origin. Create an AWS Global Accelerator standard accelerator that has the ALB and the CloudFront distribution as endpoints. Create a custom domain name that points to the accelerator DNS name. Use the custom domain name as an endpoint for the web application.
+- ✅ **C. Create an Amazon CloudFront distribution that has the S3 bucket as an origin. Create an AWS Global Accelerator standard accelerator that has the ALB and the CloudFront distribution as endpoints. Create a custom domain name that points to the accelerator DNS name. Use the custom domain name as an endpoint for the web application.**
 
 - **D.** Create an Amazon CloudFront distribution that has the ALB as an origin. Create an AWS Global Accelerator standard accelerator that has the S3 bucket as an endpoint. Create two domain names. Point one domain name to the CloudFront DNS name for dynamic content. Point the other domain name to the accelerator DNS name for static content. Use the domain names as endpoints for the web application.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -209,13 +233,15 @@ A company performs monthly maintenance on its AWS infrastructure. During these m
 
 Which solution will meet these requirements with the LEAST operational overhead?
 
-- **A.** Store the credentials as secrets in AWS Secrets Manager. Use multi-Region secret replication for the required Regions. Configure Secrets Manager to rotate the secrets on a schedule.
+- ✅ **A. Store the credentials as secrets in AWS Secrets Manager. Use multi-Region secret replication for the required Regions. Configure Secrets Manager to rotate the secrets on a schedule.**
 
 - **B.** Store the credentials as secrets in AWS Systems Manager by creating a secure string parameter. Use multi-Region secret replication for the required Regions. Configure Systems Manager to rotate the secrets on a schedule.
 
 - **C.** Store the credentials in an Amazon S3 bucket that has server-side encryption (SSE) enabled. Use Amazon EventBridge (Amazon CloudWatch Events) to invoke an AWS Lambda function to rotate the credentials.
 
 - **D.** Encrypt the credentials as secrets by using AWS Key Management Service (AWS KMS) multi- Region customer managed keys. Store the secrets in an Amazon DynamoDB global table. Use an AWS Lambda function to retrieve the secrets from DynamoDB. Use the RDS API to rotate the secrets.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -233,9 +259,11 @@ Which solution will meet these requirements?
 
 - **B.** Use Amazon RDS with a Single-AZ deployment. Configure Amazon RDS to add reader instances in a different Availability Zone.
 
-- **C.** Use Amazon Aurora with a Multi-AZ deployment. Configure Aurora Auto Scaling with Aurora Replicas.
+- ✅ **C. Use Amazon Aurora with a Multi-AZ deployment. Configure Aurora Auto Scaling with Aurora Replicas.**
 
 - **D.** Use Amazon ElastiCache for Memcached with EC2 Spot Instances.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -249,9 +277,11 @@ Which solution will meet these requirements?
 
 - **B.** Use Traffic Mirroring to mirror traffic from the production VPC for traffic inspection and filtering.
 
-- **C.** Use AWS Network Firewall to create the required rules for traffic inspection and traffic filtering for the production VPC.
+- ✅ **C. Use AWS Network Firewall to create the required rules for traffic inspection and traffic filtering for the production VPC.**
 
 - **D.** Use AWS Firewall Manager to create the required rules for traffic inspection and traffic filtering for the production VPC.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -267,7 +297,9 @@ Which solution will meet these requirements?
 
 - **C.** Create an AWS Glue table and crawler for the data in Amazon S3. Create an AWS Glue extract, transform, and load (ETL) job to produce reports. Publish the reports to Amazon S3. Use S3 bucket policies to limit access to the reports.
 
-- **D.** Create an AWS Glue table and crawler for the data in Amazon S3. Use Amazon Athena Federated Query to access data within Amazon RDS for PostgreSQL. Generate reports by using Amazon Athena. Publish the reports to Amazon S3. Use S3 bucket policies to limit access to the reports.
+- ✅ **D. Create an AWS Glue table and crawler for the data in Amazon S3. Use Amazon Athena Federated Query to access data within Amazon RDS for PostgreSQL. Generate reports by using Amazon Athena. Publish the reports to Amazon S3. Use S3 bucket policies to limit access to the reports.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -277,13 +309,15 @@ A company is implementing a new business application. The application runs on tw
 
 What should the solutions architect do to meet this requirement?
 
-- **A.** Create an IAM role that grants access to the S3 bucket. Attach the role to the EC2 instances.
+- ✅ **A. Create an IAM role that grants access to the S3 bucket. Attach the role to the EC2 instances.**
 
 - **B.** Create an IAM policy that grants access to the S3 bucket. Attach the policy to the EC2 instances.
 
 - **C.** Create an IAM group that grants access to the S3 bucket. Attach the group to the EC2 instances.
 
 - **D.** Create an IAM user that grants access to the S3 bucket. Attach the user account to the EC2 instances.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -295,15 +329,17 @@ A solutions architect needs to design a solution that uses durable, stateless co
 
 Which combination of actions will meet these requirements? (Choose two.)
 
-- **A.** Create an Amazon Simple Queue Service (Amazon SQS) queue. Configure the S3 bucket to send a notification to the SQS queue when an image is uploaded to the S3 bucket.
+- ✅ **A. Create an Amazon Simple Queue Service (Amazon SQS) queue. Configure the S3 bucket to send a notification to the SQS queue when an image is uploaded to the S3 bucket.**
 
-- **B.** Configure the Lambda function to use the Amazon Simple Queue Service (Amazon SQS) queue as the invocation source. When the SQS message is successfully processed, delete the message in the queue.
+- ✅ **B. Configure the Lambda function to use the Amazon Simple Queue Service (Amazon SQS) queue as the invocation source. When the SQS message is successfully processed, delete the message in the queue.**
 
 - **C.** Configure the Lambda function to monitor the S3 bucket for new uploads. When an uploaded image is detected, write the file name to a text file in memory and use the text file to keep track of the images that were processed.
 
 - **D.** Launch an Amazon EC2 instance to monitor an Amazon Simple Queue Service (Amazon SQS) queue. When items are added to the queue, log the file name in a text file on the EC2 instance and invoke the Lambda function.
 
 - **E.** Configure an Amazon EventBridge (Amazon CloudWatch Events) event to monitor the S3 bucket. When an image is uploaded, send an alert to an Amazon ample Notification Service (Amazon SNS) topic with the application owner's email address for further processing.
+
+> **PDF-marked answer:** A, B
 
 ---
 
@@ -317,11 +353,13 @@ Which solution will meet these requirements with the LEAST operational overhead?
 
 - **A.** Create a Network Load Balancer in the public subnet of the application's VPC to route the traffic to the appliance for packet inspection.
 
-- **B.** Create an Application Load Balancer in the public subnet of the application's VPC to route the traffic to the appliance for packet inspection.
+- ✅ **B. Create an Application Load Balancer in the public subnet of the application's VPC to route the traffic to the appliance for packet inspection.**
 
 - **C.** Deploy a transit gateway in the inspection VPC. Configure route tables to route the incoming packets through the transit gateway.
 
 - **D.** Deploy a Gateway Load Balancer in the inspection VPC. Create a Gateway Load Balancer endpoint to receive the incoming packets and forward the packets to the appliance.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -339,7 +377,9 @@ Which solution will meet these requirements?
 
 - **C.** Take EBS snapshots of the production EBS volumes. Create and initialize new EBS volumes. Attach the new EBS volumes to EC2 instances in the test environment before restoring the volumes from the production EBS snapshots.
 
-- **D.** Take EBS snapshots of the production EBS volumes. Turn on the EBS fast snapshot restore feature on the EBS snapshots. Restore the snapshots into new EBS volumes. Attach the new EBS volumes to EC2 instances in the test environment.
+- ✅ **D. Take EBS snapshots of the production EBS volumes. Turn on the EBS fast snapshot restore feature on the EBS snapshots. Restore the snapshots into new EBS volumes. Attach the new EBS volumes to EC2 instances in the test environment.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -355,7 +395,9 @@ Which solution will meet these requirements with the LEAST operational overhead?
 
 - **C.** Migrate the full application to run in containers. Host the containers on Amazon Elastic Kubernetes Service (Amazon EKS). Use the Kubernetes Cluster Autoscaler to increase and decrease the number of pods to process bursts in traffic. Store the data in Amazon RDS for MySQL.
 
-- **D.** Use an Amazon S3 bucket to host the website's static content. Deploy an Amazon CloudFront distribution. Set the S3 bucket as the origin. Use Amazon API Gateway and AWS Lambda functions for the backend APIs. Store the data in Amazon DynamoDB.
+- ✅ **D. Use an Amazon S3 bucket to host the website's static content. Deploy an Amazon CloudFront distribution. Set the S3 bucket as the origin. Use Amazon API Gateway and AWS Lambda functions for the backend APIs. Store the data in Amazon DynamoDB.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -367,11 +409,13 @@ Which storage option meets these requirements?
 
 - **A.** S3 Standard
 
-- **B.** S3 Intelligent-Tiering
+- ✅ **B. S3 Intelligent-Tiering**
 
 - **C.** S3 Standard-Infrequent Access (S3 Standard-IA)
 
 - **D.** S3 One Zone-Infrequent Access (S3 One Zone-IA)
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -383,11 +427,13 @@ Which storage solution will meet these requirements MOST cost-effectively?
 
 - **A.** Configure S3 Intelligent-Tiering to automatically migrate objects.
 
-- **B.** Create an S3 Lifecycle configuration to transition objects from S3 Standard to S3 Glacier Deep Archive after 1 month.
+- ✅ **B. Create an S3 Lifecycle configuration to transition objects from S3 Standard to S3 Glacier Deep Archive after 1 month.**
 
 - **C.** Create an S3 Lifecycle configuration to transition objects from S3 Standard to S3 Standard- Infrequent Access (S3 Standard-IA) after 1 month.
 
 - **D.** Create an S3 Lifecycle configuration to transition objects from S3 Standard to S3 One Zone- Infrequent Access (S3 One Zone-IA) after 1 month.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -401,9 +447,11 @@ How should the solutions architect generate the information with the LEAST opera
 
 - **B.** Use Cost Explorer's granular filtering feature to perform an in-depth analysis of EC2 costs based on instance types.
 
-- **C.** Use graphs from the AWS Billing and Cost Management dashboard to compare EC2 costs based on instance types for the last 2 months.
+- ✅ **C. Use graphs from the AWS Billing and Cost Management dashboard to compare EC2 costs based on instance types for the last 2 months.**
 
 - **D.** Use AWS Cost and Usage Reports to create a report and send it to an Amazon S3 bucket. Use Amazon QuickSight with Amazon S3 as a source to generate an interactive graph based on instance types.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -421,7 +469,9 @@ Which solution will meet these requirements?
 
 - **C.** Set up two Lambda functions. Configure one function to receive the information. Configure the other function to load the information into the database. Integrate the Lambda functions by using Amazon Simple Notification Service (Amazon SNS).
 
-- **D.** Set up two Lambda functions. Configure one function to receive the information. Configure the other function to load the information into the database. Integrate the Lambda functions by using an Amazon Simple Queue Service (Amazon SQS) queue.
+- ✅ **D. Set up two Lambda functions. Configure one function to receive the information. Configure the other function to load the information into the database. Integrate the Lambda functions by using an Amazon Simple Queue Service (Amazon SQS) queue.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -431,13 +481,15 @@ A company needs to review its AWS Cloud deployment to ensure that its Amazon S3 
 
 What should a solutions architect do to accomplish this goal?
 
-- **A.** Turn on AWS Config with the appropriate rules.
+- ✅ **A. Turn on AWS Config with the appropriate rules.**
 
 - **B.** Turn on AWS Trusted Advisor with the appropriate checks.
 
 - **C.** Turn on Amazon Inspector with the appropriate assessment template.
 
 - **D.** Turn on Amazon S3 server access logging. Configure Amazon EventBridge (Amazon Cloud Watch Events).
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -449,11 +501,13 @@ Which solution will meet these requirements?
 
 - **A.** Share the dashboard from the CloudWatch console. Enter the product manager's email address, and complete the sharing steps. Provide a shareable link for the dashboard to the product manager.
 
-- **B.** Create an IAM user specifically for the product manager. Attach the CloudWatchReadOnlyAccess AWS managed policy to the user. Share the new login credentials with the product manager. Share the browser URL of the correct dashboard with the product manager.
+- ✅ **B. Create an IAM user specifically for the product manager. Attach the CloudWatchReadOnlyAccess AWS managed policy to the user. Share the new login credentials with the product manager. Share the browser URL of the correct dashboard with the product manager.**
 
 - **C.** Create an IAM user for the company's employees. Attach the ViewOnlyAccess AWS managed policy to the IAM user. Share the new login credentials with the product manager. Ask the product manager to navigate to the CloudWatch console and locate the dashboard by name in the Dashboards section.
 
 - **D.** Deploy a bastion server in a public subnet. When the product manager requires access to the dashboard, start the server and share the RDP credentials. On the bastion server, ensure that the browser is configured to open the dashboard URL with cached AWS credentials that have appropriate permissions to view the dashboard.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -463,7 +517,7 @@ A company is migrating applications to AWS. The applications are deployed in dif
 
 Which solution will meet these requirements?
 
-- **A.** Enable AWS Single Sign-On (AWS SSO) from the AWS SSO console. Create a one-way forest trust or a one-way domain trust to connect the company's self-managed Microsoft Active Directory with AWS SSO by using AWS Directory Service for Microsoft Active Directory.
+- ✅ **A. Enable AWS Single Sign-On (AWS SSO) from the AWS SSO console. Create a one-way forest trust or a one-way domain trust to connect the company's self-managed Microsoft Active Directory with AWS SSO by using AWS Directory Service for Microsoft Active Directory.**
 
 - **B.** Enable AWS Single Sign-On (AWS SSO) from the AWS SSO console. Create a two-way forest trust to connect the company's self-managed Microsoft Active Directory with AWS SSO by using AWS Directory Service for Microsoft Active Directory.
 
@@ -471,6 +525,8 @@ Which solution will meet these requirements?
 - **C.** Use AWS Directory Service. Create a two-way trust relationship with the company's self-managed Microsoft Active Directory.
 
 - **D.** Deploy an identity provider (IdP) on premises. Enable AWS Single Sign-On (AWS SSO) from the AWS SSO console.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -486,9 +542,11 @@ Which solution will meet these requirements?
 
 - **B.** Deploy an Application Load Balancer (ALB) and an associated target group. Associate the target group with the Auto Scaling group. Use the ALB as an AWS Global Accelerator endpoint in each Region.
 
-- **C.** Deploy a Network Load Balancer (NLB) and an associated target group. Associate the target group with the Auto Scaling group. Create an Amazon Route 53 latency record that points to aliases for each NLB. Create an Amazon CloudFront distribution that uses the latency record as an origin.
+- ✅ **C. Deploy a Network Load Balancer (NLB) and an associated target group. Associate the target group with the Auto Scaling group. Create an Amazon Route 53 latency record that points to aliases for each NLB. Create an Amazon CloudFront distribution that uses the latency record as an origin.**
 
 - **D.** Deploy an Application Load Balancer (ALB) and an associated target group. Associate the target group with the Auto Scaling group. Create an Amazon Route 53 weighted record that points to aliases for each ALB. Deploy an Amazon CloudFront distribution that uses the weighted record as an origin.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -502,9 +560,11 @@ Which solution meets these requirements MOST cost-effectively?
 
 - **B.** Use an Auto Scaling policy with the DB instance to automatically scale when tests are completed.
 
-- **C.** Create a snapshot when tests are completed. Terminate the DB instance and restore the snapshot when required.
+- ✅ **C. Create a snapshot when tests are completed. Terminate the DB instance and restore the snapshot when required.**
 
 - **D.** Modify the DB instance to a low-capacity instance when tests are completed. Modify the DB instance again when required.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -514,13 +574,15 @@ A company that hosts its web application on AWS wants to ensure all Amazon EC2 i
 
 What should a solutions architect do to accomplish this?
 
-- **A.** Use AWS Config rules to define and detect resources that are not properly tagged.
+- ✅ **A. Use AWS Config rules to define and detect resources that are not properly tagged.**
 
 - **B.** Use Cost Explorer to display resources that are not properly tagged. Tag those resources manually.
 
 - **C.** Write API calls to check all resources for proper tag allocation. Periodically run the code on an EC2 instance.
 
 - **D.** Write API calls to check all resources for proper tag allocation. Schedule an AWS Lambda function through Amazon CloudWatch to periodically run the code.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -532,12 +594,14 @@ Which method is the MOST cost-effective for hosting the website?
 
 - **A.** Containerize the website and host it in AWS Fargate.
 
-- **B.** Create an Amazon S3 bucket and host the website there.
+- ✅ **B. Create an Amazon S3 bucket and host the website there.**
 
 - **C.** Deploy a web server on an Amazon EC2 instance to host the website.
 
 
 - **D.** Configure an Application Load Balancer with an AWS Lambda target that uses the Express.js framework.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -551,9 +615,11 @@ What should a solutions architect recommend to meet these requirements?
 
 - **B.** Stream the transactions data into Amazon Kinesis Data Firehose to store data in Amazon DynamoDB and Amazon S3. Use AWS Lambda integration with Kinesis Data Firehose to remove sensitive data. Other applications can consume the data stored in Amazon S3.
 
-- **C.** Stream the transactions data into Amazon Kinesis Data Streams. Use AWS Lambda integration to remove sensitive data from every transaction and then store the transactions data in Amazon DynamoDB. Other applications can consume the transactions data off the Kinesis data stream.
+- ✅ **C. Stream the transactions data into Amazon Kinesis Data Streams. Use AWS Lambda integration to remove sensitive data from every transaction and then store the transactions data in Amazon DynamoDB. Other applications can consume the transactions data off the Kinesis data stream.**
 
 - **D.** Store the batched transactions data in Amazon S3 as files. Use AWS Lambda to process every file and remove sensitive data before updating the files in Amazon S3. The Lambda function then stores the data in Amazon DynamoDB. Other applications can consume transaction files stored in Amazon S3.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -565,11 +631,13 @@ What should a solutions architect do to meet these requirements?
 
 - **A.** Use AWS CloudTrail to track configuration changes and AWS Config to record API calls.
 
-- **B.** Use AWS Config to track configuration changes and AWS CloudTrail to record API calls.
+- ✅ **B. Use AWS Config to track configuration changes and AWS CloudTrail to record API calls.**
 
 - **C.** Use AWS Config to track configuration changes and Amazon CloudWatch to record API calls.
 
 - **D.** Use AWS CloudTrail to track configuration changes and Amazon CloudWatch to record API calls.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -585,7 +653,9 @@ Which solution meets these requirements?
 
 - **C.** Enable AWS Shield and assign Amazon Route 53 to it.
 
-- **D.** Enable AWS Shield Advanced and assign the ELB to it.
+- ✅ **D. Enable AWS Shield Advanced and assign the ELB to it.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -600,9 +670,11 @@ Which solution will meet these requirements with the LEAST operational overhead?
 - **B.** Create a customer managed multi-Region KMS key. Create an S3 bucket in each Region. Configure replication between the S3 buckets. Configure the application to use the KMS key with client-side encryption.
 
 
-- **C.** Create a customer managed KMS key and an S3 bucket in each Region. Configure the S3 buckets to use server-side encryption with Amazon S3 managed encryption keys (SSE-S3). Configure replication between the S3 buckets.
+- ✅ **C. Create a customer managed KMS key and an S3 bucket in each Region. Configure the S3 buckets to use server-side encryption with Amazon S3 managed encryption keys (SSE-S3). Configure replication between the S3 buckets.**
 
 - **D.** Create a customer managed KMS key and an S3 bucket in each Region. Configure the S3 buckets to use server-side encryption with AWS KMS keys (SSE-KMS). Configure replication between the S3 buckets.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -614,11 +686,13 @@ Which solution will meet these requirements with the LEAST operational overhead?
 
 - **A.** Use the EC2 serial console to directly access the terminal interface of each instance for administration.
 
-- **B.** Attach the appropriate IAM role to each existing instance and new instance. Use AWS Systems Manager Session Manager to establish a remote SSH session.
+- ✅ **B. Attach the appropriate IAM role to each existing instance and new instance. Use AWS Systems Manager Session Manager to establish a remote SSH session.**
 
 - **C.** Create an administrative SSH key pair. Load the public key into each EC2 instance. Deploy a bastion host in a public subnet to provide a tunnel for administration of each instance.
 
 - **D.** Establish an AWS Site-to-Site VPN connection. Instruct administrators to use their local on- premises machines to connect directly to the instances by using SSH keys across the VPN tunnel.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -632,9 +706,11 @@ Which solution meets these requirements MOST cost-effectively?
 
 - **B.** Provision accelerators in AWS Global Accelerator. Associate the supplied IP addresses with the S3 bucket. Edit the Route 53 entries to point to the IP addresses of the accelerators.
 
-- **C.** Add an Amazon CloudFront distribution in front of the S3 bucket. Edit the Route 53 entries to point to the CloudFront distribution.
+- ✅ **C. Add an Amazon CloudFront distribution in front of the S3 bucket. Edit the Route 53 entries to point to the CloudFront distribution.**
 
 - **D.** Enable S3 Transfer Acceleration on the bucket. Edit the Route 53 entries to point to the new endpoint.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -648,11 +724,13 @@ Which solution addresses this performance issue?
 
 - **A.** Change the storage type to Provisioned IOPS SSD.
 
-- **B.** Change the DB instance to a memory optimized instance class.
+- ✅ **B. Change the DB instance to a memory optimized instance class.**
 
 - **C.** Change the DB instance to a burstable performance instance class.
 
 - **D.** Enable Multi-AZ RDS read replicas with MySQL native asynchronous replication.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -665,13 +743,15 @@ The company wants a highly available solution. However, the company needs to min
 What is the MOST operationally efficient solution that meets these requirements?
 
 
-- **A.** Create an Amazon Kinesis Data Firehose delivery stream to ingest the alerts. Configure the Kinesis Data Firehose stream to deliver the alerts to an Amazon S3 bucket. Set up an S3 Lifecycle configuration to transition data to Amazon S3 Glacier after 14 days.
+- ✅ **A. Create an Amazon Kinesis Data Firehose delivery stream to ingest the alerts. Configure the Kinesis Data Firehose stream to deliver the alerts to an Amazon S3 bucket. Set up an S3 Lifecycle configuration to transition data to Amazon S3 Glacier after 14 days.**
 
 - **B.** Launch Amazon EC2 instances across two Availability Zones and place them behind an Elastic Load Balancer to ingest the alerts. Create a script on the EC2 instances that will store the alerts in an Amazon S3 bucket. Set up an S3 Lifecycle configuration to transition data to Amazon S3 Glacier after 14 days.
 
 - **C.** Create an Amazon Kinesis Data Firehose delivery stream to ingest the alerts. Configure the Kinesis Data Firehose stream to deliver the alerts to an Amazon OpenSearch Service (Amazon Elasticsearch Service) cluster. Set up the Amazon OpenSearch Service (Amazon Elasticsearch Service) cluster to take manual snapshots every day and delete data from the cluster that is older than 14 days.
 
 - **D.** Create an Amazon Simple Queue Service (Amazon SQS) standard queue to ingest the alerts, and set the message retention period to 14 days. Configure consumers to poll the SQS queue, check the age of the message, and analyze the message data as needed. If the message is 14 days old, the consumer should copy the message to an Amazon S3 bucket and delete the message from the SQS queue.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -683,11 +763,13 @@ Which solution will meet these requirements with the LEAST operational overhead?
 
 - **A.** Create an Auto Scaling group so that EC2 instances can scale out. Configure an S3 event notification to send events to an Amazon Simple Notification Service (Amazon SNS) topic when the upload to the S3 bucket is complete.
 
-- **B.** Create an Amazon AppFlow flow to transfer data between each SaaS source and the S3 bucket. Configure an S3 event notification to send events to an Amazon Simple Notification Service (Amazon SNS) topic when the upload to the S3 bucket is complete.
+- ✅ **B. Create an Amazon AppFlow flow to transfer data between each SaaS source and the S3 bucket. Configure an S3 event notification to send events to an Amazon Simple Notification Service (Amazon SNS) topic when the upload to the S3 bucket is complete.**
 
 - **C.** Create an Amazon EventBridge (Amazon CloudWatch Events) rule for each SaaS source to send output data. Configure the S3 bucket as the rule's target. Create a second EventBridge (Cloud Watch Events) rule to send events when the upload to the S3 bucket is complete. Configure an Amazon Simple Notification Service (Amazon SNS) topic as the second rule's target.
 
 - **D.** Create a Docker container to use instead of an EC2 instance. Host the containerized application on Amazon Elastic Container Service (Amazon ECS). Configure Amazon CloudWatch Container Insights to send events to an Amazon Simple Notification Service (Amazon SNS) topic when the upload to the S3 bucket is complete.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -701,9 +783,11 @@ What is the MOST cost-effective way for the company to avoid Regional data trans
 
 - **B.** Replace the NAT gateway with a NAT instance.
 
-- **C.** Deploy a gateway VPC endpoint for Amazon S3.
+- ✅ **C. Deploy a gateway VPC endpoint for Amazon S3.**
 
 - **D.** Provision an EC2 Dedicated Host to run the EC2 instances.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -716,11 +800,13 @@ Which solution meets these requirements?
 - **A.** Establish AWS VPN connections and proxy all traffic through a VPC gateway endpoint.
 
 
-- **B.** Establish a new AWS Direct Connect connection and direct backup traffic through this new connection.
+- ✅ **B. Establish a new AWS Direct Connect connection and direct backup traffic through this new connection.**
 
 - **C.** Order daily AWS Snowball devices. Load the data onto the Snowball devices and return the devices to AWS each day.
 
 - **D.** Submit a support ticket through the AWS Management Console. Request the removal of S3 service limits from the account.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -732,13 +818,15 @@ Which combination of steps should a solutions architect take to meet these requi
 
 - **A.** Enable versioning on the S3 bucket.
 
-- **B.** Enable MFA Delete on the S3 bucket.
+- ✅ **B. Enable MFA Delete on the S3 bucket.**
 
 - **C.** Create a bucket policy on the S3 bucket.
 
-- **D.** Enable default encryption on the S3 bucket.
+- ✅ **D. Enable default encryption on the S3 bucket.**
 
 - **E.** Create a lifecycle policy for the objects in the S3 bucket.
+
+> **PDF-marked answer:** B, D
 
 ---
 
@@ -754,13 +842,15 @@ Which combination of actions should a solutions architect take to ensure that th
 
 - **A.** Deploy the Lambda function in multiple Availability Zones.
 
-- **B.** Create an Amazon Simple Queue Service (Amazon SQS) queue, and subscribe it to the SNS topic.
+- ✅ **B. Create an Amazon Simple Queue Service (Amazon SQS) queue, and subscribe it to the SNS topic.**
 
 - **C.** Increase the CPU and memory that are allocated to the Lambda function.
 
 - **D.** Increase provisioned throughput for the Lambda function.
 
-- **E.** Modify the Lambda function to read from an Amazon Simple Queue Service (Amazon SQS) queue.
+- ✅ **E. Modify the Lambda function to read from an Amazon Simple Queue Service (Amazon SQS) queue.**
+
+> **PDF-marked answer:** B, E
 
 ---
 
@@ -774,11 +864,13 @@ What should a solutions architect do to meet these requirements with the LEAST d
 
 - **A.** Use an Amazon S3 bucket as a secure transfer point. Use Amazon Inspector to scan the objects in the bucket. If objects contain PII, trigger an S3 Lifecycle policy to remove the objects that contain PII.
 
-- **B.** Use an Amazon S3 bucket as a secure transfer point. Use Amazon Macie to scan the objects in the bucket. If objects contain PII, use Amazon Simple Notification Service (Amazon SNS) to trigger a notification to the administrators to remove the objects that contain PII.
+- ✅ **B. Use an Amazon S3 bucket as a secure transfer point. Use Amazon Macie to scan the objects in the bucket. If objects contain PII, use Amazon Simple Notification Service (Amazon SNS) to trigger a notification to the administrators to remove the objects that contain PII.**
 
 - **C.** Implement custom scanning algorithms in an AWS Lambda function. Trigger the function when objects are loaded into the bucket. If objects contain PII, use Amazon Simple Notification Service (Amazon SNS) to trigger a notification to the administrators to remove the objects that contain PII.
 
 - **D.** Implement custom scanning algorithms in an AWS Lambda function. Trigger the function when objects are loaded into the bucket. If objects contain PII, use Amazon Simple Email Service (Amazon SES) to trigger a notification to the administrators and trigger an S3 Lifecycle policy to remove the meats that contain PII.
+
+> **PDF-marked answer:** B
 
 ---
 
@@ -794,7 +886,9 @@ What should the company do to guarantee the EC2 capacity?
 
 - **C.** Purchase Reserved Instances that specify the Region and three Availability Zones needed.
 
-- **D.** Create an On-Demand Capacity Reservation that specifies the Region and three Availability Zones needed.
+- ✅ **D. Create an On-Demand Capacity Reservation that specifies the Region and three Availability Zones needed.**
+
+> **PDF-marked answer:** D
 
 ---
 
@@ -804,13 +898,15 @@ A company's website uses an Amazon EC2 instance store for its catalog of items. 
 
 What should a solutions architect do to meet these requirements?
 
-- **A.** Move the catalog to Amazon ElastiCache for Redis.
+- ✅ **A. Move the catalog to Amazon ElastiCache for Redis.**
 
 - **B.** Deploy a larger EC2 instance with a larger instance store.
 
 - **C.** Move the catalog from the instance store to Amazon S3 Glacier Deep Archive.
 
 - **D.** Move the catalog to an Amazon Elastic File System (Amazon EFS) file system.
+
+> **PDF-marked answer:** A
 
 ---
 
@@ -824,9 +920,11 @@ Which solution will meet these requirements MOST cost-effectively?
 
 - **B.** Store individual files in Amazon S3 Intelligent-Tiering. Use S3 Lifecycle policies to move the files to S3 Glacier Flexible Retrieval after 1 year. Query and retrieve the files that are in Amazon S3 by using Amazon Athena. Query and retrieve the files that are in S3 Glacier by using S3 Glacier Select.
 
-- **C.** Store individual files with tags in Amazon S3 Standard storage. Store search metadata for each archive in Amazon S3 Standard storage. Use S3 Lifecycle policies to move the files to S3 Glacier Instant Retrieval after 1 year. Query and retrieve the files by searching for metadata from Amazon S3.
+- ✅ **C. Store individual files with tags in Amazon S3 Standard storage. Store search metadata for each archive in Amazon S3 Standard storage. Use S3 Lifecycle policies to move the files to S3 Glacier Instant Retrieval after 1 year. Query and retrieve the files by searching for metadata from Amazon S3.**
 
 - **D.** Store individual files in Amazon S3 Standard storage. Use S3 Lifecycle policies to move the files to S3 Glacier Deep Archive after 1 year. Store search metadata in Amazon RDS. Query the files from Amazon RDS. Retrieve the files from S3 Glacier Deep Archive.
+
+> **PDF-marked answer:** C
 
 ---
 
@@ -842,6 +940,8 @@ What should a solutions architect do to meet these requirements?
 
 - **C.** Schedule an AWS Systems Manager maintenance window to apply the patch to all EC2 instances.
 
-- **D.** Use AWS Systems Manager Run Command to run a custom command that applies the patch to all EC2 instances.
+- ✅ **D. Use AWS Systems Manager Run Command to run a custom command that applies the patch to all EC2 instances.**
+
+> **PDF-marked answer:** D
 
 [Back to index](../README.md)
