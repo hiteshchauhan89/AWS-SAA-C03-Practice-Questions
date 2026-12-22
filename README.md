@@ -8,6 +8,8 @@ This repository organizes the supplied SAA-C03 study question collection into fo
 
 ## Question bank
 
+Read the question and options directly on GitHub, then click **Show Answer** to reveal the PDF-marked answer. No separate website is required; record your scores manually in the performance tracking section.
+
 | Set | Questions |
 | --- | --- |
 | Set 1 | [001–050](Questions/Questions-001-050.md) |
@@ -47,7 +49,7 @@ These are personal practice benchmarks, not official AWS passing-score equivalen
 - Verify technical details against current AWS documentation.
 - Use this material for study, not as a guarantee of questions on any certification exam.
 
-This is an independent study resource, not an official AWS certification product. The source PDF was supplied by the repository owner; the Markdown is a transcription. Answer options marked in bold in the source PDF are highlighted with ✅ and a **PDF-marked answer** label, including multiple selections. These markings are transcribed, not independently verified, and may contain errors.
+This is an independent study resource, not an official AWS certification product. The source PDF was supplied by the repository owner; the Markdown is a transcription. Answer options marked in bold in the source PDF are hidden inside a **Show Answer** expandable section for each question. Open a question set, choose your answer mentally or on paper, then expand the answer section to compare your selection. Multiple marked options are included when present. These markings are transcribed, not independently verified, and may contain errors.
 
 ## Official resources
 

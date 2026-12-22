@@ -2,7 +2,7 @@
 
 [Back to index](../README.md)
 
-> ✅ **PDF-marked answer:** Bold options in the source PDF are highlighted below. These markings have not been independently verified; consult AWS documentation before relying on them.
+> Attempt each question, then expand **Show Answer** to see the options marked in the original PDF. These answers have not been independently verified.
 
 ## Question 101
 
@@ -10,7 +10,7 @@ A solutions architect is designing a VPC with public and private subnets. The VP
 
 subnets. The private subnets require access to the internet to allow Amazon EC2 instances to download software updates. What should the solutions architect do to enable Internet access for the private subnets?
 
-- ✅ **A. Create three NAT gateways, one for each public subnet in each AZ. Create a private route table for each AZ that forwards non-VPC traffic to the NAT gateway in its AZ.**
+- **A.** Create three NAT gateways, one for each public subnet in each AZ. Create a private route table for each AZ that forwards non-VPC traffic to the NAT gateway in its AZ.
 
 - **B.** Create three NAT instances, one for each private subnet in each AZ. Create a private route table for each AZ that forwards non-VPC traffic to the NAT instance in its AZ.
 
@@ -18,7 +18,16 @@ subnets. The private subnets require access to the internet to allow Amazon EC2 
 
 - **D.** Create an egress-only internet gateway on one of the public subnets. Update the route table for the private subnets that forward non-VPC traffic to the egress-only Internet gateway.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Create three NAT gateways, one for each public subnet in each AZ. Create a private route table for each AZ that forwards non-VPC traffic to the NAT gateway in its AZ.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -26,9 +35,9 @@ subnets. The private subnets require access to the internet to allow Amazon EC2 
 
 A company wants to migrate an on-premises data center to AWS. The data center hosts an SFTP server that stores its data on an NFS-based file system. The server holds 200 GB of data that needs to be transferred. The server must be hosted on an Amazon EC2 instance that uses an Amazon Elastic File System (Amazon EFS) file system. Which combination of steps should a solutions architect take to automate this task? (Choose two.)
 
-- ✅ **A. Launch the EC2 instance into the same Availability Zone as the EFS file system.**
+- **A.** Launch the EC2 instance into the same Availability Zone as the EFS file system.
 
-- ✅ **B. Install an AWS DataSync agent in the on-premises data center.**
+- **B.** Install an AWS DataSync agent in the on-premises data center.
 
 - **C.** Create a secondary Amazon Elastic Block Store (Amazon EBS) volume on the EC2 instance for the data.
 
@@ -36,7 +45,17 @@ A company wants to migrate an on-premises data center to AWS. The data center ho
 
 - **E.** Use AWS DataSync to create a suitable location configuration for the on-premises SFTP server.
 
-> **PDF-marked answer:** A, B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A, B
+
+- ✅ **A.** Launch the EC2 instance into the same Availability Zone as the EFS file system.
+- ✅ **B.** Install an AWS DataSync agent in the on-premises data center.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -46,7 +65,7 @@ A company has an AWS Glue extract, transform, and load (ETL) job that runs every
 
 What should the solutions architect do to prevent AWS Glue from reprocessing old data?
 
-- ✅ **A. Edit the job to use job bookmarks.**
+- **A.** Edit the job to use job bookmarks.
 
 - **B.** Edit the job to delete data after the data is processed.
 
@@ -54,7 +73,16 @@ What should the solutions architect do to prevent AWS Glue from reprocessing old
 
 - **D.** Use a FindMatches machine learning (ML) transform.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Edit the job to use job bookmarks.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -62,17 +90,27 @@ What should the solutions architect do to prevent AWS Glue from reprocessing old
 
 A solutions architect must design a highly available infrastructure for a website. The website is powered by Windows web servers that run on Amazon EC2 instances. The solutions architect must implement a solution that can mitigate a large-scale DDoS attack that originates from thousands of IP addresses. Downtime is not acceptable for the website. Which actions should the solutions architect take to protect the website from such an attack? (Choose two.)
 
-- ✅ **A. Use AWS Shield Advanced to stop the DDoS attack.**
+- **A.** Use AWS Shield Advanced to stop the DDoS attack.
 
 - **B.** Configure Amazon GuardDuty to automatically block the attackers.
 
-- ✅ **C. Configure the website to use Amazon CloudFront for both static and dynamic content.**
+- **C.** Configure the website to use Amazon CloudFront for both static and dynamic content.
 
 - **D.** Use an AWS Lambda function to automatically add attacker IP addresses to VPC network ACLs.
 
 - **E.** Use EC2 Spot Instances in an Auto Scaling group with a target tracking scaling policy that is set to 80% CPU utilization.
 
-> **PDF-marked answer:** A, C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A, C
+
+- ✅ **A.** Use AWS Shield Advanced to stop the DDoS attack.
+- ✅ **C.** Configure the website to use Amazon CloudFront for both static and dynamic content.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -87,9 +125,18 @@ A company is preparing to deploy a new serverless workload. A solutions architec
 - **C.** Add a resource-based policy to the function with lambda:* as the action and Service: events.amazonaws.com as the principal.
 
 
-- ✅ **D. Add a resource-based policy to the function with lambda:InvokeFunction as the action and Service: events.amazonaws.com as the principal.**
+- **D.** Add a resource-based policy to the function with lambda:InvokeFunction as the action and Service: events.amazonaws.com as the principal.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Add a resource-based policy to the function with lambda:InvokeFunction as the action and Service: events.amazonaws.com as the principal.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -103,9 +150,18 @@ A company is preparing to store confidential data in Amazon S3. For compliance r
 
 - **C.** Server-side encryption with AWS KMS keys (SSE-KMS) with manual rotation
 
-- ✅ **D. Server-side encryption with AWS KMS keys (SSE-KMS) with automatic rotation**
+- **D.** Server-side encryption with AWS KMS keys (SSE-KMS) with automatic rotation
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Server-side encryption with AWS KMS keys (SSE-KMS) with automatic rotation
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -119,9 +175,18 @@ A bicycle sharing company is developing a multi-tier architecture to track the l
 
 - **C.** Use Amazon QuickSight with Amazon Redshift.
 
-- ✅ **D. Use Amazon API Gateway with Amazon Kinesis Data Analytics.**
+- **D.** Use Amazon API Gateway with Amazon Kinesis Data Analytics.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Use Amazon API Gateway with Amazon Kinesis Data Analytics.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -133,11 +198,20 @@ A company has an automobile sales website that stores its listings in a database
 
 - **B.** Create an AWS Lambda function triggered when the database on Amazon RDS is updated to send the information to an Amazon Simple Queue Service (Amazon SQS) FIFO queue for the targets to consume.
 
-- ✅ **C. Subscribe to an RDS event notification and send an Amazon Simple Queue Service (Amazon SQS) queue fanned out to multiple Amazon Simple Notification Service (Amazon SNS) topics. Use AWS Lambda functions to update the targets.**
+- **C.** Subscribe to an RDS event notification and send an Amazon Simple Queue Service (Amazon SQS) queue fanned out to multiple Amazon Simple Notification Service (Amazon SNS) topics. Use AWS Lambda functions to update the targets.
 
 - **D.** Subscribe to an RDS event notification and send an Amazon Simple Notification Service (Amazon SNS) topic fanned out to multiple Amazon Simple Queue Service (Amazon SQS) queues. Use AWS Lambda functions to update the targets.
 
-> **PDF-marked answer:** C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C
+
+- ✅ **C.** Subscribe to an RDS event notification and send an Amazon Simple Queue Service (Amazon SQS) queue fanned out to multiple Amazon Simple Notification Service (Amazon SNS) topics. Use AWS Lambda functions to update the targets.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -151,9 +225,18 @@ A company needs to store data in Amazon S3 and must prevent the data from being 
 
 - **C.** Create an S3 bucket. Use AWS CloudTrail to track any S3 API events that modify the objects. Upon notification, restore the modified objects from any backup versions that the company has.
 
-- ✅ **D. Create an S3 bucket with S3 Object Lock enabled. Enable versioning. Add a legal hold to the objects. Add the s3:PutObjectLegalHold permission to the IAM policies of users who need to delete the objects.**
+- **D.** Create an S3 bucket with S3 Object Lock enabled. Enable versioning. Add a legal hold to the objects. Add the s3:PutObjectLegalHold permission to the IAM policies of users who need to delete the objects.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Create an S3 bucket with S3 Object Lock enabled. Enable versioning. Add a legal hold to the objects. Add the s3:PutObjectLegalHold permission to the IAM policies of users who need to delete the objects.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -165,15 +248,25 @@ Which combination of actions should the solutions architect take to meet these r
 
 - **A.** Configure the application to upload images to S3 Glacier.
 
-- ✅ **B. Configure the web server to upload the original images to Amazon S3.**
+- **B.** Configure the web server to upload the original images to Amazon S3.
 
 - **C.** Configure the application to upload images directly from each user's browser to Amazon S3 through the use of a presigned URL
 
-- ✅ **D. Configure S3 Event Notifications to invoke an AWS Lambda function when an image is uploaded. Use the function to resize the image.**
+- **D.** Configure S3 Event Notifications to invoke an AWS Lambda function when an image is uploaded. Use the function to resize the image.
 
 - **E.** Create an Amazon EventBridge (Amazon CloudWatch Events) rule that invokes an AWS Lambda function on a schedule to resize uploaded images.
 
-> **PDF-marked answer:** B, D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B, D
+
+- ✅ **B.** Configure the web server to upload the original images to Amazon S3.
+- ✅ **D.** Configure S3 Event Notifications to invoke an AWS Lambda function when an image is uploaded. Use the function to resize the image.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -187,9 +280,18 @@ A company recently migrated a message processing system to AWS. The system recei
 
 - **C.** Use Amazon MQ with active/standby brokers configured across two Availability Zones. Add an additional consumer EC2 instance in another Availability Zone. Use Amazon RDS for MySQL with Multi-AZ enabled.
 
-- ✅ **D. Use Amazon MQ with active/standby brokers configured across two Availability Zones. Add an Auto Scaling group for the consumer EC2 instances across two Availability Zones. Use Amazon RDS for MySQL with Multi-AZ enabled.**
+- **D.** Use Amazon MQ with active/standby brokers configured across two Availability Zones. Add an Auto Scaling group for the consumer EC2 instances across two Availability Zones. Use Amazon RDS for MySQL with Multi-AZ enabled.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Use Amazon MQ with active/standby brokers configured across two Availability Zones. Add an Auto Scaling group for the consumer EC2 instances across two Availability Zones. Use Amazon RDS for MySQL with Multi-AZ enabled.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -197,7 +299,7 @@ A company recently migrated a message processing system to AWS. The system recei
 
 A company hosts a containerized web application on a fleet of on-premises servers that process incoming requests. The number of requests is growing quickly. The on-premises servers cannot handle the increased number of requests. The company wants to move the application to AWS with minimum code changes and minimum development effort. Which solution will meet these requirements with the LEAST operational overhead?
 
-- ✅ **A. Use AWS Fargate on Amazon Elastic Container Service (Amazon ECS) to run the containerized web application with Service Auto Scaling. Use an Application Load Balancer to distribute the incoming requests.**
+- **A.** Use AWS Fargate on Amazon Elastic Container Service (Amazon ECS) to run the containerized web application with Service Auto Scaling. Use an Application Load Balancer to distribute the incoming requests.
 
 - **B.** Use two Amazon EC2 instances to host the containerized web application. Use an Application Load Balancer to distribute the incoming requests.
 
@@ -205,7 +307,16 @@ A company hosts a containerized web application on a fleet of on-premises server
 
 - **D.** Use a high performance computing (HPC) solution such as AWS ParallelCluster to establish an HPC cluster that can process the incoming requests at the appropriate scale.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Use AWS Fargate on Amazon Elastic Container Service (Amazon ECS) to run the containerized web application with Service Auto Scaling. Use an Application Load Balancer to distribute the incoming requests.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -217,12 +328,21 @@ A company uses 50 TB of data for reporting. The company wants to move this data 
 
 - **B.** Order an AWS Snowcone device to move the data. Deploy the transformation application to the device.
 
-- ✅ **C. Order an AWS Snowball Edge Storage Optimized device. Copy the data to the device. Create a custom transformation job by using AWS Glue.**
+- **C.** Order an AWS Snowball Edge Storage Optimized device. Copy the data to the device. Create a custom transformation job by using AWS Glue.
 
 
 - **D.** Order an AWS Snowball Edge Storage Optimized device that includes Amazon EC2 compute. Copy the data to the device. Create a new EC2 instance on AWS to run the transformation application.
 
-> **PDF-marked answer:** C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C
+
+- ✅ **C.** Order an AWS Snowball Edge Storage Optimized device. Copy the data to the device. Create a custom transformation job by using AWS Glue.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -230,7 +350,7 @@ A company uses 50 TB of data for reporting. The company wants to move this data 
 
 A company has created an image analysis application in which users can upload photos and add photo frames to their images. The users upload images and metadata to indicate which photo frames they want to add to their images. The application uses a single Amazon EC2 instance and Amazon DynamoDB to store the metadata. The application is becoming more popular, and the number of users is increasing. The company expects the number of concurrent users to vary significantly depending on the time of day and day of week. The company must ensure that the application can scale to meet the needs of the growing user base. Which solution meats these requirements?
 
-- ✅ **A. Use AWS Lambda to process the photos. Store the photos and metadata in DynamoDB.**
+- **A.** Use AWS Lambda to process the photos. Store the photos and metadata in DynamoDB.
 
 - **B.** Use Amazon Kinesis Data Firehose to process the photos and to store the photos and metadata.
 
@@ -238,7 +358,16 @@ A company has created an image analysis application in which users can upload ph
 
 - **D.** Increase the number of EC2 instances to three. Use Provisioned IOPS SSD (io2) Amazon Elastic Block Store (Amazon EBS) volumes to store the photos and metadata.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Use AWS Lambda to process the photos. Store the photos and metadata in DynamoDB.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -250,11 +379,20 @@ A medical records company is hosting an application on Amazon EC2 instances. The
 
 - **B.** Configure the security group for the EC2 instances to restrict outbound traffic so that only traffic to the S3 prefix list is permitted
 
-- ✅ **C. Move the EC2 instances to private subnets. Create a VPC endpoint for Amazon S3, and link the endpoint to the route table for the private subnets.**
+- **C.** Move the EC2 instances to private subnets. Create a VPC endpoint for Amazon S3, and link the endpoint to the route table for the private subnets.
 
 - **D.** Remove the internet gateway from the VPC. Set up an AWS Direct Connect connection, and route traffic to Amazon S3 over the Direct Connect connection.
 
-> **PDF-marked answer:** C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C
+
+- ✅ **C.** Move the EC2 instances to private subnets. Create a VPC endpoint for Amazon S3, and link the endpoint to the route table for the private subnets.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -262,17 +400,27 @@ A medical records company is hosting an application on Amazon EC2 instances. The
 
 A company uses a popular content management system (CMS) for its corporate website. However, the required patching and maintenance are burdensome. The company is redesigning its website and wants anew solution. The website will be updated four times a year and does not need to have any dynamic content available. The solution must provide high scalability and enhanced security. Which combination of changes will meet these requirements with the LEAST operational overhead? (Choose two.)
 
-- ✅ **A. Configure Amazon CloudFront in front of the website to use HTTPS functionality.**
+- **A.** Configure Amazon CloudFront in front of the website to use HTTPS functionality.
 
 - **B.** Deploy an AWS WAF web ACL in front of the website to provide HTTPS functionality.
 
 - **C.** Create and deploy an AWS Lambda function to manage and serve the website content.
 
-- ✅ **D. Create the new website and an Amazon S3 bucket. Deploy the website on the S3 bucket with static website hosting enabled.**
+- **D.** Create the new website and an Amazon S3 bucket. Deploy the website on the S3 bucket with static website hosting enabled.
 
 - **E.** Create the new website. Deploy the website by using an Auto Scaling group of Amazon EC2 instances behind an Application Load Balancer.
 
-> **PDF-marked answer:** A, D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A, D
+
+- ✅ **A.** Configure Amazon CloudFront in front of the website to use HTTPS functionality.
+- ✅ **D.** Create the new website and an Amazon S3 bucket. Deploy the website on the S3 bucket with static website hosting enabled.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -285,11 +433,20 @@ A company stores its application logs in an Amazon CloudWatch Logs log group. A 
 - **B.** Create an AWS Lambda function. Use the log group to invoke the function to write the logs to Amazon OpenSearch Service (Amazon Elasticsearch Service).
 
 
-- ✅ **C. Create an Amazon Kinesis Data Firehose delivery stream. Configure the log group as the delivery streams sources. Configure Amazon OpenSearch Service (Amazon Elasticsearch Service) as the delivery stream's destination.**
+- **C.** Create an Amazon Kinesis Data Firehose delivery stream. Configure the log group as the delivery streams sources. Configure Amazon OpenSearch Service (Amazon Elasticsearch Service) as the delivery stream's destination.
 
 - **D.** Install and configure Amazon Kinesis Agent on each application server to deliver the logs to Amazon Kinesis Data Streams. Configure Kinesis Data Streams to deliver the logs to Amazon OpenSearch Service (Amazon Elasticsearch Service).
 
-> **PDF-marked answer:** C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C
+
+- ✅ **C.** Create an Amazon Kinesis Data Firehose delivery stream. Configure the log group as the delivery streams sources. Configure Amazon OpenSearch Service (Amazon Elasticsearch Service) as the delivery stream's destination.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -303,9 +460,18 @@ A company is building a web-based application running on Amazon EC2 instances in
 
 - **C.** Amazon OpenSearch Service (Amazon Elasticsearch Service)
 
-- ✅ **D. Amazon S3**
+- **D.** Amazon S3
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Amazon S3
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -313,7 +479,7 @@ A company is building a web-based application running on Amazon EC2 instances in
 
 A global company is using Amazon API Gateway to design REST APIs for its loyalty club users in the us-east-1 Region and the ap-southeast-2 Region. A solutions architect must design a solution to protect these API Gateway managed REST APIs across multiple accounts from SQL injection and cross-site scripting attacks. Which solution will meet these requirements with the LEAST amount of administrative effort?
 
-- ✅ **A. Set up AWS WAF in both Regions. Associate Regional web ACLs with an API stage.**
+- **A.** Set up AWS WAF in both Regions. Associate Regional web ACLs with an API stage.
 
 - **B.** Set up AWS Firewall Manager in both Regions. Centrally configure AWS WAF rules.
 
@@ -321,7 +487,16 @@ A global company is using Amazon API Gateway to design REST APIs for its loyalty
 
 - **D.** Set up AWS Shield in one of the Regions. Associate Regional web ACLs with an API stage.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Set up AWS WAF in both Regions. Associate Regional web ACLs with an API stage.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -329,7 +504,7 @@ A global company is using Amazon API Gateway to design REST APIs for its loyalty
 
 A company has implemented a self-managed DNS solution on three Amazon EC2 instances behind a Network Load Balancer (NLB) in the us-west-2 Region. Most of the company's users are located in the United States and Europe. The company wants to improve the performance and availability of the solution. The company launches and configures three EC2 instances in the eu-west- 1 Region and adds the EC2 instances as targets for a new NLB. Which solution can the company use to route traffic to all the EC2 instances?
 
-- ✅ **A. Create an Amazon Route 53 geolocation routing policy to route requests to one of the two NLBs. Create an Amazon CloudFront distribution. Use the Route 53 record as the distribution’s origin.**
+- **A.** Create an Amazon Route 53 geolocation routing policy to route requests to one of the two NLBs. Create an Amazon CloudFront distribution. Use the Route 53 record as the distribution’s origin.
 
 - **B.** Create a standard accelerator in AWS Global Accelerator. Create endpoint groups in us-west-2 and eu-west-1. Add the two NLBs as endpoints for the endpoint groups.
 
@@ -337,7 +512,16 @@ A company has implemented a self-managed DNS solution on three Amazon EC2 instan
 
 - **D.** Replace the two NLBs with two Application Load Balancers (ALBs). Create an Amazon Route 53 latency routing policy to route requests to one of the two ALBs. Create an Amazon CloudFront distribution. Use the Route 53 record as the distribution’s origin.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Create an Amazon Route 53 geolocation routing policy to route requests to one of the two NLBs. Create an Amazon CloudFront distribution. Use the Route 53 record as the distribution’s origin.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -345,7 +529,7 @@ A company has implemented a self-managed DNS solution on three Amazon EC2 instan
 
 A company is running an online transaction processing (OLTP) workload on AWS. This workload uses an unencrypted Amazon RDS DB instance in a Multi-AZ deployment. Daily database snapshots are taken from this instance. What should a solutions architect do to ensure the database and snapshots are always encrypted moving forward?
 
-- ✅ **A. Encrypt a copy of the latest DB snapshot. Replace existing DB instance by restoring the encrypted snapshot.**
+- **A.** Encrypt a copy of the latest DB snapshot. Replace existing DB instance by restoring the encrypted snapshot.
 
 - **B.** Create a new encrypted Amazon Elastic Block Store (Amazon EBS) volume and copy the snapshots to it. Enable encryption on the DB instance.
 
@@ -353,7 +537,16 @@ A company is running an online transaction processing (OLTP) workload on AWS. Th
 
 - **D.** Copy the snapshots to an Amazon S3 bucket that is encrypted using server-side encryption with AWS Key Management Service (AWS KMS) managed keys (SSE-KMS).
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Encrypt a copy of the latest DB snapshot. Replace existing DB instance by restoring the encrypted snapshot.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -363,13 +556,22 @@ A company wants to build a scalable key management infrastructure to support dev
 
 - **A.** Use multi-factor authentication (MFA) to protect the encryption keys.
 
-- ✅ **B. Use AWS Key Management Service (AWS KMS) to protect the encryption keys.**
+- **B.** Use AWS Key Management Service (AWS KMS) to protect the encryption keys.
 
 - **C.** Use AWS Certificate Manager (ACM) to create, store, and assign the encryption keys.
 
 - **D.** Use an IAM policy to limit the scope of users who have access permissions to protect the encryption keys.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Use AWS Key Management Service (AWS KMS) to protect the encryption keys.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -387,9 +589,18 @@ What should a solutions architect do to increase the application's performance?
 
 - **C.** Create another EC2 instance as a proxy server. Migrate the SSL certificate to the new instance and configure it to direct connections to the existing EC2 instances.
 
-- ✅ **D. Import the SSL certificate into AWS Certificate Manager (ACM). Create an Application Load Balancer with an HTTPS listener that uses the SSL certificate from ACM.**
+- **D.** Import the SSL certificate into AWS Certificate Manager (ACM). Create an Application Load Balancer with an HTTPS listener that uses the SSL certificate from ACM.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Import the SSL certificate into AWS Certificate Manager (ACM). Create an Application Load Balancer with an HTTPS listener that uses the SSL certificate from ACM.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -397,7 +608,7 @@ What should a solutions architect do to increase the application's performance?
 
 A company has a highly dynamic batch processing job that uses many Amazon EC2 instances to complete it. The job is stateless in nature, can be started and stopped at any given time with no negative impact, and typically takes upwards of 60 minutes total to complete. The company has asked a solutions architect to design a scalable and cost-effective solution that meets the requirements of the job. What should the solutions architect recommend?
 
-- ✅ **A. Implement EC2 Spot Instances.**
+- **A.** Implement EC2 Spot Instances.
 
 - **B.** Purchase EC2 Reserved Instances.
 
@@ -405,7 +616,16 @@ A company has a highly dynamic batch processing job that uses many Amazon EC2 in
 
 - **D.** Implement the processing on AWS Lambda.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Implement EC2 Spot Instances.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -417,13 +637,23 @@ A company runs its two-tier ecommerce website on AWS. The web tier consists of a
 
 - **B.** Configure a VPC with two private subnets and two NAT gateways across two Availability Zones. Deploy an Application Load Balancer in the private subnets.
 
-- ✅ **C. Use an Auto Scaling group to launch the EC2 instances in public subnets across two Availability Zones. Deploy an RDS Multi-AZ DB instance in private subnets.**
+- **C.** Use an Auto Scaling group to launch the EC2 instances in public subnets across two Availability Zones. Deploy an RDS Multi-AZ DB instance in private subnets.
 
 - **D.** Configure a VPC with one public subnet, one private subnet, and two NAT gateways across two Availability Zones. Deploy an Application Load Balancer in the public subnet.
 
-- ✅ **E. Configure a VPC with two public subnets, two private subnets, and two NAT gateways across two Availability Zones. Deploy an Application Load Balancer in the public subnets.**
+- **E.** Configure a VPC with two public subnets, two private subnets, and two NAT gateways across two Availability Zones. Deploy an Application Load Balancer in the public subnets.
 
-> **PDF-marked answer:** C, E
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C, E
+
+- ✅ **C.** Use an Auto Scaling group to launch the EC2 instances in public subnets across two Availability Zones. Deploy an RDS Multi-AZ DB instance in private subnets.
+- ✅ **E.** Configure a VPC with two public subnets, two private subnets, and two NAT gateways across two Availability Zones. Deploy an Application Load Balancer in the public subnets.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -434,13 +664,22 @@ A solutions architect needs to implement a solution to reduce a company's storag
 
 - **A.** Set up an S3 Lifecycle policy to transition objects to S3 Glacier Deep Archive immediately.
 
-- ✅ **B. Set up an S3 Lifecycle policy to transition objects to S3 Glacier Deep Archive after 2 years.**
+- **B.** Set up an S3 Lifecycle policy to transition objects to S3 Glacier Deep Archive after 2 years.
 
 - **C.** Use S3 Intelligent-Tiering. Activate the archiving option to ensure that data is archived in S3 Glacier Deep Archive.
 
 - **D.** Set up an S3 Lifecycle policy to transition objects to S3 One Zone-Infrequent Access (S3 One Zone-IA) immediately and to S3 Glacier Deep Archive after 2 years.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Set up an S3 Lifecycle policy to transition objects to S3 Glacier Deep Archive after 2 years.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -448,7 +687,7 @@ A solutions architect needs to implement a solution to reduce a company's storag
 
 A media company is evaluating the possibility of moving its systems to the AWS Cloud. The company needs at least 10 TB of storage with the maximum possible I/O performance for video processing, 300 TB of very durable storage for storing media content, and 900 TB of storage to meet requirements for archival media that is not in use anymore. Which set of services should a solutions architect recommend to meet these requirements?
 
-- ✅ **A. Amazon EBS for maximum performance, Amazon S3 for durable data storage, and Amazon S3 Glacier for archival storage**
+- **A.** Amazon EBS for maximum performance, Amazon S3 for durable data storage, and Amazon S3 Glacier for archival storage
 
 - **B.** Amazon EBS for maximum performance, Amazon EFS for durable data storage, and Amazon S3 Glacier for archival storage
 
@@ -456,7 +695,16 @@ A media company is evaluating the possibility of moving its systems to the AWS C
 
 - **D.** Amazon EC2 instance store for maximum performance, Amazon S3 for durable data storage, and Amazon S3 Glacier for archival storage
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Amazon EBS for maximum performance, Amazon S3 for durable data storage, and Amazon S3 Glacier for archival storage
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -464,7 +712,7 @@ A media company is evaluating the possibility of moving its systems to the AWS C
 
 A company wants to run applications in containers in the AWS Cloud. These applications are stateless and can tolerate disruptions within the underlying infrastructure. The company needs a solution that minimizes cost and operational overhead. What should a solutions architect do to meet these requirements?
 
-- ✅ **A. Use Spot Instances in an Amazon EC2 Auto Scaling group to run the application containers.**
+- **A.** Use Spot Instances in an Amazon EC2 Auto Scaling group to run the application containers.
 
 - **B.** Use Spot Instances in an Amazon Elastic Kubernetes Service (Amazon EKS) managed node group.
 
@@ -472,7 +720,16 @@ A company wants to run applications in containers in the AWS Cloud. These applic
 
 - **D.** Use On-Demand Instances in an Amazon Elastic Kubernetes Service (Amazon EKS) managed node group.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Use Spot Instances in an Amazon EC2 Auto Scaling group to run the application containers.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -480,7 +737,7 @@ A company wants to run applications in containers in the AWS Cloud. These applic
 
 A company is running a multi-tier web application on premises. The web application is containerized and runs on a number of Linux hosts connected to a PostgreSQL database that contains user records. The operational overhead of maintaining the infrastructure and capacity planning is limiting the company's growth. A solutions architect must improve the application's infrastructure. Which combination of actions should the solutions architect take to accomplish this? (Choose two.)
 
-- ✅ **A. Migrate the PostgreSQL database to Amazon Aurora.**
+- **A.** Migrate the PostgreSQL database to Amazon Aurora.
 
 - **B.** Migrate the web application to be hosted on Amazon EC2 instances.
 
@@ -488,9 +745,19 @@ A company is running a multi-tier web application on premises. The web applicati
 
 - **D.** Set up Amazon ElastiCache between the web application and the PostgreSQL database.
 
-- ✅ **E. Migrate the web application to be hosted on AWS Fargate with Amazon Elastic Container Service (Amazon ECS).**
+- **E.** Migrate the web application to be hosted on AWS Fargate with Amazon Elastic Container Service (Amazon ECS).
 
-> **PDF-marked answer:** A, E
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A, E
+
+- ✅ **A.** Migrate the PostgreSQL database to Amazon Aurora.
+- ✅ **E.** Migrate the web application to be hosted on AWS Fargate with Amazon Elastic Container Service (Amazon ECS).
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -500,13 +767,22 @@ An application runs on Amazon EC2 instances across multiple Availability Zonas. 
 
 - **A.** Use a simple scaling policy to dynamically scale the Auto Scaling group.
 
-- ✅ **B. Use a target tracking policy to dynamically scale the Auto Scaling group.**
+- **B.** Use a target tracking policy to dynamically scale the Auto Scaling group.
 
 - **C.** Use an AWS Lambda function ta update the desired Auto Scaling group capacity.
 
 - **D.** Use scheduled scaling actions to scale up and scale down the Auto Scaling group.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Use a target tracking policy to dynamically scale the Auto Scaling group.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -520,9 +796,18 @@ A company is developing a file-sharing application that will use an Amazon S3 bu
 
 - **C.** Write an S3 bucket policy that assigns the CloudFront distribution ID as the Principal and assigns the target S3 bucket as the Amazon Resource Name (ARN).
 
-- ✅ **D. Create an origin access identity (OAI). Assign the OAI to the CloudFront distribution. Configure the S3 bucket permissions so that only the OAI has read permission.**
+- **D.** Create an origin access identity (OAI). Assign the OAI to the CloudFront distribution. Configure the S3 bucket permissions so that only the OAI has read permission.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Create an origin access identity (OAI). Assign the OAI to the CloudFront distribution. Configure the S3 bucket permissions so that only the OAI has read permission.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -530,7 +815,7 @@ A company is developing a file-sharing application that will use an Amazon S3 bu
 
 A company’s website provides users with downloadable historical performance reports. The website needs a solution that will scale to meet the company’s website demands globally. The solution should be cost-effective, limit the provisioning of infrastructure resources, and provide the fastest possible response time. Which combination should a solutions architect recommend to meet these requirements?
 
-- ✅ **A. Amazon CloudFront and Amazon S3**
+- **A.** Amazon CloudFront and Amazon S3
 
 - **B.** AWS Lambda and Amazon DynamoDB
 
@@ -538,7 +823,16 @@ A company’s website provides users with downloadable historical performance re
 
 - **D.** Amazon Route 53 with internal Application Load Balancers
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Amazon CloudFront and Amazon S3
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -552,9 +846,18 @@ A company runs an Oracle database on premises. As part of the company’s migrat
 
 - **C.** Migrate the Oracle database to Amazon RDS Custom for Oracle. Create a read replica for the database in another AWS Region.
 
-- ✅ **D. Migrate the Oracle database to Amazon RDS for Oracle. Create a standby database in another Availability Zone.**
+- **D.** Migrate the Oracle database to Amazon RDS for Oracle. Create a standby database in another Availability Zone.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Migrate the Oracle database to Amazon RDS for Oracle. Create a standby database in another Availability Zone.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -562,7 +865,7 @@ A company runs an Oracle database on premises. As part of the company’s migrat
 
 A company wants to move its application to a serverless solution. The serverless solution needs to analyze existing and new data by using SL. The company stores the data in an Amazon S3 bucket. The data requires encryption and must be replicated to a different AWS Region. Which solution will meet these requirements with the LEAST operational overhead?
 
-- ✅ **A. Create a new S3 bucket. Load the data into the new S3 bucket. Use S3 Cross-Region Replication (CRR) to replicate encrypted objects to an S3 bucket in another Region. Use server-side encryption with AWS KMS multi-Region kays (SSE-KMS). Use Amazon Athena to query the data.**
+- **A.** Create a new S3 bucket. Load the data into the new S3 bucket. Use S3 Cross-Region Replication (CRR) to replicate encrypted objects to an S3 bucket in another Region. Use server-side encryption with AWS KMS multi-Region kays (SSE-KMS). Use Amazon Athena to query the data.
 
 - **B.** Create a new S3 bucket. Load the data into the new S3 bucket. Use S3 Cross-Region Replication (CRR) to replicate encrypted objects to an S3 bucket in another Region. Use server-side encryption with AWS KMS multi-Region keys (SSE-KMS). Use Amazon RDS to query the data.
 
@@ -570,7 +873,16 @@ A company wants to move its application to a serverless solution. The serverless
 
 - **D.** Load the data into the existing S3 bucket. Use S3 Cross-Region Replication (CRR) to replicate encrypted objects to an S3 bucket in another Region. Use server-side encryption with Amazon S3 managed encryption keys (SSE-S3). Use Amazon RDS to query the data.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Create a new S3 bucket. Load the data into the new S3 bucket. Use S3 Cross-Region Replication (CRR) to replicate encrypted objects to an S3 bucket in another Region. Use server-side encryption with AWS KMS multi-Region kays (SSE-KMS). Use Amazon Athena to query the data.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -586,9 +898,18 @@ must be initiated only from the company’s VPC. Which solution will mast these 
 
 - **C.** Create a NAT gateway in a public subnet of the company’s VPUpdate the route table to connect to the target service.
 
-- ✅ **D. Ask the provider to create a VPC endpoint for the target service. Use AWS PrivateLink to connect to the target service.**
+- **D.** Ask the provider to create a VPC endpoint for the target service. Use AWS PrivateLink to connect to the target service.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Ask the provider to create a VPC endpoint for the target service. Use AWS PrivateLink to connect to the target service.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -600,13 +921,23 @@ A company is migrating its on-premises PostgreSQL database to Amazon Aurora Post
 
 - **B.** Create a database backup of the on-premises database.
 
-- ✅ **C. Create an AWS Database Migration Service (AWS DMS) replication server.**
+- **C.** Create an AWS Database Migration Service (AWS DMS) replication server.
 
-- ✅ **D. Convert the database schema by using the AWS Schema Conversion Tool (AWS SCT).**
+- **D.** Convert the database schema by using the AWS Schema Conversion Tool (AWS SCT).
 
 - **E.** Create an Amazon EventBridge (Amazon CloudWatch Events) rule to monitor the database synchronization.
 
-> **PDF-marked answer:** C, D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C, D
+
+- ✅ **C.** Create an AWS Database Migration Service (AWS DMS) replication server.
+- ✅ **D.** Convert the database schema by using the AWS Schema Conversion Tool (AWS SCT).
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -620,9 +951,18 @@ A company uses AWS Organizations to create dedicated AWS accounts for each busin
 
 - **C.** Configure all AWS account root user email messages to be sent to one administrator who is responsible for monitoring alerts and forwarding those alerts to the appropriate groups.
 
-- ✅ **D. Configure all existing AWS accounts and all newly created accounts to use the same root user email address. Configure AWS account alternate contacts in the AWS Organizations console or programmatically.**
+- **D.** Configure all existing AWS accounts and all newly created accounts to use the same root user email address. Configure AWS account alternate contacts in the AWS Organizations console or programmatically.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Configure all existing AWS accounts and all newly created accounts to use the same root user email address. Configure AWS account alternate contacts in the AWS Organizations console or programmatically.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -632,13 +972,22 @@ A company runs its ecommerce application on AWS. Every new order is published as
 
 - **A.** Migrate the queue to a redundant pair (active/standby) of RabbitMQ instances on Amazon MQ. Create a Multi-AZ Auto Scaling group for EC2 instances that host the application. Create another Multi-AZ Auto Scaling group for EC2 instances that host the PostgreSQL database.
 
-- ✅ **B. Migrate the queue to a redundant pair (active/standby) of RabbitMQ instances on Amazon MQ. Create a Multi-AZ Auto Scaling group for EC2 instances that host the application. Migrate the database to run on a Multi-AZ deployment of Amazon RDS for PostgreSQL.**
+- **B.** Migrate the queue to a redundant pair (active/standby) of RabbitMQ instances on Amazon MQ. Create a Multi-AZ Auto Scaling group for EC2 instances that host the application. Migrate the database to run on a Multi-AZ deployment of Amazon RDS for PostgreSQL.
 
 - **C.** Create a Multi-AZ Auto Scaling group for EC2 instances that host the RabbitMQ queue. Create another Multi-AZ Auto Scaling group for EC2 instances that host the application. Migrate the database to run on a Multi-AZ deployment of Amazon RDS for PostgreSQL.
 
 - **D.** Create a Multi-AZ Auto Scaling group for EC2 instances that host the RabbitMQ queue. Create another Multi-AZ Auto Scaling group for EC2 instances that host the application. Create a third Multi- AZ Auto Scaling group for EC2 instances that host the PostgreSQL database.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Migrate the queue to a redundant pair (active/standby) of RabbitMQ instances on Amazon MQ. Create a Multi-AZ Auto Scaling group for EC2 instances that host the application. Migrate the database to run on a Multi-AZ deployment of Amazon RDS for PostgreSQL.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -646,7 +995,7 @@ A company runs its ecommerce application on AWS. Every new order is published as
 
 A reporting team receives files each day in an Amazon S3 bucket. The reporting team manually reviews and copies the files from this initial S3 bucket to an analysis S3 bucket each day at the same time to use with Amazon QuickSight. Additional teams are starting to send more files in larger sizes to the initial S3 bucket. The reporting team wants to move the files automatically analysis S3 bucket as the files enter the initial S3 bucket. The reporting team also wants to use AWS Lambda functions to run pattern- matching code on the copied data. In addition, the reporting team wants to send the data files to a pipeline in Amazon SageMaker Pipelines. What should a solutions architect do to meet these requirements with the LEAST operational overhead?
 
-- ✅ **A. Create a Lambda function to copy the files to the analysis S3 bucket. Create an S3 event notification for the analysis S3 bucket. Configure Lambda and SageMaker Pipelines as destinations of the event notification. Configure s3:ObjectCreated:Put as the event type.**
+- **A.** Create a Lambda function to copy the files to the analysis S3 bucket. Create an S3 event notification for the analysis S3 bucket. Configure Lambda and SageMaker Pipelines as destinations of the event notification. Configure s3:ObjectCreated:Put as the event type.
 
 - **B.** Create a Lambda function to copy the files to the analysis S3 bucket. Configure the analysis S3 bucket to send event notifications to Amazon EventBridge (Amazon CloudWatch Events). Configure an ObjectCreated rule in EventBridge (CloudWatch Events). Configure Lambda and SageMaker Pipelines as targets for the rule.
 
@@ -654,7 +1003,16 @@ A reporting team receives files each day in an Amazon S3 bucket. The reporting t
 
 - **D.** Configure S3 replication between the S3 buckets. Configure the analysis S3 bucket to send event notifications to Amazon EventBridge (Amazon CloudWatch Events). Configure an ObjectCreated rule in EventBridge (CloudWatch Events). Configure Lambda and SageMaker Pipelines as targets for the rule.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Create a Lambda function to copy the files to the analysis S3 bucket. Create an S3 event notification for the analysis S3 bucket. Configure Lambda and SageMaker Pipelines as destinations of the event notification. Configure s3:ObjectCreated:Put as the event type.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -662,17 +1020,27 @@ A reporting team receives files each day in an Amazon S3 bucket. The reporting t
 
 A solutions architect needs to help a company optimize the cost of running an application on AWS. The application will use Amazon EC2 instances, AWS Fargate, and AWS Lambda for compute within the architecture. The EC2 instances will run the data ingestion layer of the application. EC2 usage will be sporadic and unpredictable. Workloads that run on EC2 instances can be interrupted at any time. The application front end will run on Fargate, and Lambda will serve the API layer. The front-end utilization and API layer utilization will be predictable over the course of the next year. Which combination of purchasing options will provide the MOST cost-effective solution for hosting this application? (Choose two.)
 
-- ✅ **A. Use Spot Instances for the data ingestion layer**
+- **A.** Use Spot Instances for the data ingestion layer
 
 - **B.** Use On-Demand Instances for the data ingestion layer
 
-- ✅ **C. Purchase a 1-year Compute Savings Plan for the front end and API layer.**
+- **C.** Purchase a 1-year Compute Savings Plan for the front end and API layer.
 
 - **D.** Purchase 1-year All Upfront Reserved instances for the data ingestion layer.
 
 - **E.** Purchase a 1-year EC2 instance Savings Plan for the front end and API layer.
 
-> **PDF-marked answer:** A, C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A, C
+
+- ✅ **A.** Use Spot Instances for the data ingestion layer
+- ✅ **C.** Purchase a 1-year Compute Savings Plan for the front end and API layer.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -682,13 +1050,22 @@ A company runs a web-based portal that provides users with global breaking news,
 
 - **A.** Deploy the application stack in a single AWS Region. Use Amazon CloudFront to serve all static and dynamic content by specifying the ALB as an origin.
 
-- ✅ **B. Deploy the application stack in two AWS Regions. Use an Amazon Route 53 latency routing policy to serve all content from the ALB in the closest Region.**
+- **B.** Deploy the application stack in two AWS Regions. Use an Amazon Route 53 latency routing policy to serve all content from the ALB in the closest Region.
 
 - **C.** Deploy the application stack in a single AWS Region. Use Amazon CloudFront to serve the static content. Serve the dynamic content directly from the ALB.
 
 - **D.** Deploy the application stack in two AWS Regions. Use an Amazon Route 53 geolocation routing policy to serve all content from the ALB in the closest Region.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Deploy the application stack in two AWS Regions. Use an Amazon Route 53 latency routing policy to serve all content from the ALB in the closest Region.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -700,11 +1077,20 @@ A gaming company is designing a highly available architecture. The application r
 
 - **B.** Configure Amazon CloudFront to forward requests to a Network Load Balancer. Use AWS Lambda for the application in an AWS Application Auto Scaling group.
 
-- ✅ **C. Configure AWS Global Accelerator to forward requests to a Network Load Balancer. Use Amazon EC2 instances for the application in an EC2 Auto Scaling group.**
+- **C.** Configure AWS Global Accelerator to forward requests to a Network Load Balancer. Use Amazon EC2 instances for the application in an EC2 Auto Scaling group.
 
 - **D.** Configure Amazon API Gateway to forward requests to an Application Load Balancer. Use Amazon EC2 instances for the application in an EC2 Auto Scaling group.
 
-> **PDF-marked answer:** C
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** C
+
+- ✅ **C.** Configure AWS Global Accelerator to forward requests to a Network Load Balancer. Use Amazon EC2 instances for the application in an EC2 Auto Scaling group.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -718,9 +1104,18 @@ A company wants to migrate its existing on-premises monolithic application to AW
 
 - **C.** Host the application on Amazon EC2 instances. Set up an Application Load Balancer with EC2 instances in an Auto Scaling group as targets.
 
-- ✅ **D. Host the application on Amazon Elastic Container Service (Amazon ECS). Set up an Application Load Balancer with Amazon ECS as the target.**
+- **D.** Host the application on Amazon Elastic Container Service (Amazon ECS). Set up an Application Load Balancer with Amazon ECS as the target.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Host the application on Amazon Elastic Container Service (Amazon ECS). Set up an Application Load Balancer with Amazon ECS as the target.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -730,13 +1125,22 @@ A company recently started using Amazon Aurora as the data store for its global 
 
 - **A.** Migrate the monthly reporting to Amazon Redshift.
 
-- ✅ **B. Migrate the monthly reporting to an Aurora Replica.**
+- **B.** Migrate the monthly reporting to an Aurora Replica.
 
 - **C.** Migrate the Aurora database to a larger instance class.
 
 - **D.** Increase the Provisioned IOPS on the Aurora instance.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Migrate the monthly reporting to an Aurora Replica.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -750,9 +1154,18 @@ A company hosts a website analytics application on a single Amazon EC2 On-Demand
 
 - **C.** Migrate the database to an Amazon Aurora MySQL DB instance. Create an AWS Lambda function to stop the EC2 instance and change the instance type. Create an Amazon CloudWatch alarm to invoke the Lambda function when CPU utilization surpasses 75%.
 
-- ✅ **D. Migrate the database to an Amazon Aurora MySQL DB instance. Create an AMI of the web application. Apply the AMI to a launch template. Create an Auto Scaling group with the launch template Configure the launch template to use a Spot Fleet. Attach an Application Load Balancer to the Auto Scaling group.**
+- **D.** Migrate the database to an Amazon Aurora MySQL DB instance. Create an AMI of the web application. Apply the AMI to a launch template. Create an Auto Scaling group with the launch template Configure the launch template to use a Spot Fleet. Attach an Application Load Balancer to the Auto Scaling group.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Migrate the database to an Amazon Aurora MySQL DB instance. Create an AMI of the web application. Apply the AMI to a launch template. Create an Auto Scaling group with the launch template Configure the launch template to use a Spot Fleet. Attach an Application Load Balancer to the Auto Scaling group.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -764,13 +1177,22 @@ Application usage is low during weekends. The company wants to minimize its EC2 
 
 - **A.** Use Spot Instances for the entire workload.
 
-- ✅ **B. Use Reserved Instances for the baseline level of usage. Use Spot instances for any additional capacity that the application needs.**
+- **B.** Use Reserved Instances for the baseline level of usage. Use Spot instances for any additional capacity that the application needs.
 
 - **C.** Use On-Demand Instances for the baseline level of usage. Use Spot Instances for any additional capacity that the application needs.
 
 - **D.** Use Dedicated Instances for the baseline level of usage. Use On-Demand Instances for any additional capacity that the application needs.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Use Reserved Instances for the baseline level of usage. Use Spot instances for any additional capacity that the application needs.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -780,13 +1202,22 @@ A company needs to retain application log files for a critical application for 1
 
 - **A.** Store the logs in Amazon S3. Use AWS Backup to move logs more than 1 month old to S3 Glacier Deep Archive.
 
-- ✅ **B. Store the logs in Amazon S3. Use S3 Lifecycle policies to move logs more than 1 month old to S3 Glacier Deep Archive.**
+- **B.** Store the logs in Amazon S3. Use S3 Lifecycle policies to move logs more than 1 month old to S3 Glacier Deep Archive.
 
 - **C.** Store the logs in Amazon CloudWatch Logs. Use AWS Backup to move logs more than 1 month old to S3 Glacier Deep Archive.
 
 - **D.** Store the logs in Amazon CloudWatch Logs. Use Amazon S3 Lifecycle policies to move logs more than 1 month old to S3 Glacier Deep Archive.
 
-> **PDF-marked answer:** B
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** B
+
+- ✅ **B.** Store the logs in Amazon S3. Use S3 Lifecycle policies to move logs more than 1 month old to S3 Glacier Deep Archive.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -800,9 +1231,18 @@ A company has a data ingestion workflow that includes the following components: 
 
 - **C.** Configure the SNS topic’s retry strategy to increase both the number of retries and the wait time between retries.
 
-- ✅ **D. Configure an Amazon Simple Queue Service (Amazon SQS) queue as the on-failure destination. Modify the Lambda function to process messages in the queue.**
+- **D.** Configure an Amazon Simple Queue Service (Amazon SQS) queue as the on-failure destination. Modify the Lambda function to process messages in the queue.
 
-> **PDF-marked answer:** D
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** D
+
+- ✅ **D.** Configure an Amazon Simple Queue Service (Amazon SQS) queue as the on-failure destination. Modify the Lambda function to process messages in the queue.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -810,7 +1250,7 @@ A company has a data ingestion workflow that includes the following components: 
 
 A company has a service that produces event data. The company wants to use AWS to process the event data as it is received. The data is written in a specific order that must be maintained throughout processing. The company wants to implement a solution that minimizes operational overhead. How should a solutions architect accomplish this?
 
-- ✅ **A. Create an Amazon Simple Queue Service (Amazon SQS) FIFO queue to hold messages. Set up an AWS Lambda function to process messages from the queue.**
+- **A.** Create an Amazon Simple Queue Service (Amazon SQS) FIFO queue to hold messages. Set up an AWS Lambda function to process messages from the queue.
 
 - **B.** Create an Amazon Simple Notification Service (Amazon SNS) topic to deliver notifications containing payloads to process. Configure an AWS Lambda function as a subscriber.
 
@@ -818,7 +1258,16 @@ A company has a service that produces event data. The company wants to use AWS t
 
 - **D.** Create an Amazon Simple Notification Service (Amazon SNS) topic to deliver notifications containing payloads to process. Configure an Amazon Simple Queue Service (Amazon SQS) queue as a subscriber.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Create an Amazon Simple Queue Service (Amazon SQS) FIFO queue to hold messages. Set up an AWS Lambda function to process messages from the queue.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 ---
 
@@ -828,7 +1277,7 @@ A company is migrating an application from on-premises servers to Amazon EC2 ins
 
 also must reduce false alarms. What should the solutions architect do to meet these requirements?
 
-- ✅ **A. Create Amazon CloudWatch composite alarms where possible.**
+- **A.** Create Amazon CloudWatch composite alarms where possible.
 
 - **B.** Create Amazon CloudWatch dashboards to visualize the metrics and react to issues quickly.
 
@@ -836,6 +1285,15 @@ also must reduce false alarms. What should the solutions architect do to meet th
 
 - **D.** Create single Amazon CloudWatch metric alarms with multiple metric thresholds where possible.
 
-> **PDF-marked answer:** A
+<details>
+<summary>Show Answer</summary>
+
+**PDF-marked answer:** A
+
+- ✅ **A.** Create Amazon CloudWatch composite alarms where possible.
+
+*Source-marked answer; not independently verified.*
+
+</details>
 
 [Back to index](../README.md)
